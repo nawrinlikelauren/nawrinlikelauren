@@ -46,11 +46,6 @@
     and [_more_!](https://nawrinlikelauren.github.io)
 
 
-### Skills
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,mysql,sqlite,html,css,git,github,vscode" />
-</div>
-
 ### Contact Me!👩🏻‍💻
 - Email: nawrinmsikder@gmail.com
 - LinkedIn: https://www.linkedin.com/in/nawrinsikder
